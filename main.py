@@ -1,3 +1,5 @@
+"""Writes the spreadsheet-formula entry text to /output/entry.txt."""
+
 import os
 
 TEXT = """Google Sheets: bank lines missing from your ledger
